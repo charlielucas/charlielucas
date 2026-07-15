@@ -1,19 +1,23 @@
 # Charlie Lucas
 
-Machine learning engineer focused on applied ML systems, data quality, evaluation, and practical workflows people can inspect and improve.
+Machine learning engineer focused on building reliable systems around data and
+model outputs.
 
-## Selected work
+I like work where quality is visible: explicit thresholds, useful review queues,
+lineage, reconciliation, and numerical validation. My projects turn messy data
+and technical assumptions into workflows that are testable, inspectable, and
+safe to change.
 
-- [Product Taxonomy Classifier](https://github.com/charlielucas/product-taxonomy-classifier-demo): classification, confidence scoring, validation, and review routing for product records.
-- [Telemetry Anomaly Detection](https://github.com/charlielucas/telemetry-anomaly-detection-demo): transparent anomaly scoring for synthetic spacecraft telemetry.
-- [Award Availability Scanner](https://github.com/charlielucas/award-availability-scanner): API-style data normalization, filtering, and ranking for travel availability records.
-- [Model Output Review](https://github.com/charlielucas/model-output-review-demo): confidence-based review queues and traceable human corrections.
-- [Travel Planning Dashboard](https://github.com/charlielucas/travel-planning-dashboard): a local-first front-end project for schedules, routes, and planning checks.
+## Start here
 
-## Interests
+- [SKU Sleuth](https://github.com/charlielucas/sku-sleuth): an auditable batch-classification pipeline with fail-closed quality gates, schema-drift detection, lineage, and post-load reconciliation.
+- [Orbital Mechanics Simulation](https://github.com/charlielucas/orbital-mechanics-simulation): a NumPy and RK4 astrodynamics implementation with quantitative two-body and J2 validation, reproducible plots, and machine-readable evidence.
+
+## What I work on
 
 - Applied machine learning and data products
-- Data quality, evaluation, and human review workflows
-- Transportation, space, and health-related technology
+- Evaluation, data quality, lineage, and human review
+- Scientific computing for aerospace and transportation
 
-The public projects here use synthetic or illustrative data and do not include employer code or private datasets.
+All public projects use synthetic or illustrative data. They include no employer
+code or private datasets.
