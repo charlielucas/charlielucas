@@ -16,8 +16,8 @@ checks for about 300 scheduled jobs.
 I care a lot about proving that a system behaves correctly before changing it.
 For the migration, I built automated coverage for the updated read paths and a
 separate reconciliation validator. That work caught a 34 percent row loss
-before release. The final backend change has not happened yet. It is still
-behind implementation work and a full development rehearsal.
+before release. The final backend change has not happened yet. It still needs
+implementation work and a full development rehearsal.
 
 ## Selected projects
 
@@ -25,8 +25,8 @@ behind implementation work and a full development rehearsal.
   for testing product classification, quality gates, migration checks, lineage,
   and safe loading.
 - [Weekmark Household Lab](https://github.com/charlielucas/household-finance-lab)
-  is a household planning dashboard with a cash forecast covering 13 weeks, scenario
-  controls, financing checks, synthetic data, and accessible chart
+  is a household planning dashboard with a cash forecast covering 13 weeks,
+  scenario controls, financing checks, synthetic data, and accessible chart
   alternatives. [View the live demo](https://weekmark-household-lab.charlielucas95.chatgpt.site).
 - [Orbital Mechanics Simulation](https://github.com/charlielucas/orbital-mechanics-simulation)
   implements two-body and J2 orbital propagation with NumPy and RK4. It
