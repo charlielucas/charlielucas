@@ -24,6 +24,11 @@ implementation work and a full development rehearsal.
 - [SKU Sleuth](https://github.com/charlielucas/sku-sleuth) is a Streamlit app
   for testing product classification, quality gates, migration checks, lineage,
   and safe loading. [View the live app](https://sku-sleuth.streamlit.app/).
+- [Telemetry Anomaly Review](https://github.com/charlielucas/telemetry-anomaly-detection-demo)
+  is a Streamlit app for finding and explaining unusual points in synthetic
+  spacecraft telemetry. It compares one combined baseline with separate
+  baselines for each operating mode and provides a downloadable review queue.
+  [View the live app](https://telemetry-anomaly-review.streamlit.app/).
 - [Weekmark Household Lab](https://github.com/charlielucas/household-finance-lab)
   is a household planning dashboard with a cash forecast covering 13 weeks,
   scenario controls, financing checks, synthetic data, and accessible chart
