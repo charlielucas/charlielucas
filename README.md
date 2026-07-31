@@ -36,7 +36,7 @@ implementation work and a full development rehearsal.
 - [Orbital Mechanics Simulation](https://github.com/charlielucas/orbital-mechanics-simulation)
   implements two-body and J2 orbital propagation with NumPy and RK4. It
   includes quantitative validation, reproducible plots, and the data behind
-  each result.
+  each result. [View the live app](https://orbital-mechanics-explorer.streamlit.app/).
 
 ## What I care about in technical work
 
