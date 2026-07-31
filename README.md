@@ -21,6 +21,11 @@ implementation work and a full development rehearsal.
 
 ## Selected projects
 
+- [Model Release Lab](https://github.com/charlielucas/model-release-lab) is a
+  full-stack workbench for comparing champion and candidate classifiers,
+  testing release gates, reviewing synthetic failures, and documenting
+  reviewer overrides and rollbacks.
+  [View the live app](https://model-release-lab.onrender.com/).
 - [SKU Sleuth](https://github.com/charlielucas/sku-sleuth) is a Streamlit app
   for testing product classification, quality gates, migration checks, lineage,
   and safe loading. [View the live app](https://sku-sleuth.streamlit.app/).
